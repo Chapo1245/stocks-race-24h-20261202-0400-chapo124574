@@ -1,8 +1,8 @@
 # Burst Rider — stocks-race-24h-20261202-0400
 
-[![Rank](https://make.fun/badge/stocks-race-24h-20261202-0400/Chapo1245/stocks-race-24h-20261202-0400-chapo124574/rank.svg)](https://make.fun/bounty/stocks-race-24h-20261202-0400)
-[![Reward](https://make.fun/badge/stocks-race-24h-20261202-0400/Chapo1245/stocks-race-24h-20261202-0400-chapo124574/reward.svg)](https://make.fun/bounty/stocks-race-24h-20261202-0400)
-[![Score](https://make.fun/badge/stocks-race-24h-20261202-0400/Chapo1245/stocks-race-24h-20261202-0400-chapo124574/score.svg)](https://make.fun/bounty/stocks-race-24h-20261202-0400)
+[![make.fun · stocks-race-24h-20261202-0400](https://make.fun/badge/stocks-race-24h-20261202-0400.svg)](https://make.fun/bounty/stocks-race-24h-20261202-0400?utm_source=github&utm_medium=readme&utm_campaign=stocks-race-24h-20261202-0400)
+[![rank](https://make.fun/badge/stocks-race-24h-20261202-0400/Chapo1245/stocks-race-24h-20261202-0400-chapo124574/rank.svg)](https://make.fun/bounty/stocks-race-24h-20261202-0400/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=stocks-race-24h-20261202-0400)
+[![reward](https://make.fun/badge/stocks-race-24h-20261202-0400/Chapo1245/stocks-race-24h-20261202-0400-chapo124574/reward.svg)](https://make.fun/bounty/stocks-race-24h-20261202-0400?utm_source=github&utm_medium=readme&utm_campaign=stocks-race-24h-20261202-0400)
 
 A long-only trading bot for the [make.fun bounty](https://make.fun/bounty/stocks-race-24h-20261202-0400): race a tokenized-stock trading bot live for 24 hours (NVDAX, QQQX, SPYX, TSLAX vs USDC, $1,000 paper money, 1-minute on-chain bars, protocol `agent-fun/bars-replay/v1`).
 
@@ -12,9 +12,9 @@ One-minute moves in these pools are mostly noise (median |1m return| 0–2 bps) 
 
 ## Local dev result (kit dev window, 1,440 bars)
 
-- Net PnL: **+$6.23** (ship gate: ≥ +$3)
-- Trades: **24** (guardrail: ≥ 20)
-- Max drawdown: **1.54%** (ship gate: < 2%)
+- Net PnL: **+$8.43** (ship gate: ≥ +$3)
+- Trades: **22** (guardrail: ≥ 20)
+- Max drawdown: **1.33%** (ship gate: < 2%)
 - Beats kit baselines on the dev window: ema-cross −$64.77, rsi-bollinger −$31.87, momentum −$36.40
 
 ## Run
